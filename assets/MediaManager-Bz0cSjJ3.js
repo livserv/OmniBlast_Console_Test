@@ -1,0 +1,1 @@
+import{A as e,P as t}from"../index.BLMf9Y7i.js";import{n}from"./media-HR2iQuLZ.js";t();var r=e(),i=()=>(0,r.jsxs)(`div`,{className:`space-y-6 p-6`,children:[(0,r.jsx)(`h1`,{className:`text-2xl font-bold`,children:`Media Manager`}),(0,r.jsx)(n,{showUpload:!0,showViewToggle:!0,showSearch:!0,showFilter:!0})]});export{i as default};

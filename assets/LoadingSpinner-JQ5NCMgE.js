@@ -1,0 +1,1 @@
+import{A as e,F as t,P as n,m as r}from"../index.BLMf9Y7i.js";var i=t(r(),1);n();var a=e(),o=({size:e=`md`,className:t})=>(0,a.jsx)(`div`,{className:(0,i.default)(`animate-spin rounded-full border-2 border-gray-300 border-t-blue-600`,{sm:`w-4 h-4`,md:`w-8 h-8`,lg:`w-12 h-12`}[e],t)});export{o as t};
